@@ -48,10 +48,10 @@ Thumbs.db
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Data files (optional - uncomment if you don't want to track large data files)
-# *.csv
-# *.json
-# *.pkl
+# Data files (exclude large data files from git)
+data/ratings.csv
+*.json
+*.pkl
 
 # Logs
 *.log
