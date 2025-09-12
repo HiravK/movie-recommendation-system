@@ -110,3 +110,4 @@ This version:
 ✔️ Ready for contributors, recruiters, or users to understand & run.  
 
 Do you want me to also add a **diagram/flowchart** (recommendation pipeline: *User → Ratings → Collaborative Filtering → Recommended Movies*) inside the README for more clarity?
+The full ratings dataset (`data/ratings.csv`) is not included in this repository due to its large size (800+ MB). For production use, you would need to download the complete dataset separately.
